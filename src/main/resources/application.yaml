@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+redisson:
+  address: redis://localhost:6379
+
+jobqueue:
+  worker-count: 8
+  max-retries: 3
+  base-backoff-ms: 500
+  poll-interval-ms: 200
